@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oliver Nguyen (Tuan Anh Nguyen) — Staff / Lead iOS Engineer</title>
+    <title>Oliver Nguyen (Tuan Anh Nguyen) — Senior / Lead iOS Engineer</title>
+    <meta name="description" content="Senior iOS Engineer with 12+ years of experience building scalable, high-performance mobile apps for 10M–100M+ users. Expert in Swift, SwiftUI, Swift Concurrency, Objective-C, StoreKit, Clean Architecture, and AI-augmented SDLC (AI SDLC).">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -19,7 +20,6 @@
                         brand: {
                             50: '#f0fdf4',
                             100: '#dcfce7',
-                            400: '#4ade80',
                             500: '#22c55e',
                             600: '#16a34a',
                             700: '#15803d',
@@ -34,28 +34,28 @@
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body { font-family: 'Inter', sans-serif; overflow-x: clip; }
+        body { font-family: 'Inter', sans-serif; }
         .glass-panel {
-            background: rgba(15, 23, 42, 0.8);
+            background: rgba(255, 255, 255, 0.85);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
         }
-        html:not(.dark) .glass-panel {
-            background: rgba(255, 255, 255, 0.85);
+        html.dark .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
         }
     </style>
 </head>
-<body class="dark:bg-slate-950 bg-white dark:text-slate-100 text-slate-900 antialiased selection:bg-brand-500 selection:text-slate-950 transition-colors duration-300">
+<body class="dark:bg-slate-950 bg-slate-50 dark:text-slate-100 text-slate-900 antialiased selection:bg-brand-500 selection:text-slate-950 transition-colors duration-300" id="bodyTag">
 
     <!-- Scroll Progress Bar -->
-    <div id="scrollProgress" class="fixed top-0 left-0 h-[3px] w-0 bg-gradient-to-r from-brand-500 to-teal-400 z-[60] pointer-events-none transition-[width] duration-75 shadow-[0_0_8px_rgba(34,197,94,0.45)]"></div>
+    <div id="scrollProgress" class="fixed top-0 left-0 h-[3px] w-0 bg-gradient-to-r from-brand-500 to-teal-400 z-[60] pointer-events-none transition-[width] duration-75 ease-out"></div>
 
     <!-- Navigation Header -->
     <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b dark:border-slate-800/80 border-slate-200/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-2">
-            <a href="#" class="text-lg sm:text-xl font-bold tracking-tight flex items-center gap-2 shrink-0">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight flex items-center gap-2">
                 <span class="w-9 h-9 rounded-xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 font-mono text-sm shadow-sm">ON</span>
-                <span class="dark:text-white text-slate-900 whitespace-nowrap">Oliver Nguyen</span>
+                <span class="dark:text-white text-slate-900">Oliver Nguyen</span>
             </a>
 
             <nav class="hidden lg:flex items-center gap-8 text-sm font-medium dark:text-slate-400 text-slate-600">
@@ -67,7 +67,7 @@
                 <a href="#blogs" class="hover:text-brand-500 transition-colors">Blogs</a>
             </nav>
 
-            <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+            <div class="flex items-center gap-3">
                 <!-- Theme Toggle Button -->
                 <button id="themeToggle" type="button" aria-label="Toggle Theme" class="w-10 h-10 rounded-xl dark:bg-slate-900 bg-slate-100 border dark:border-slate-800 border-slate-200 flex items-center justify-center dark:text-yellow-400 text-slate-700 hover:scale-105 transition-all">
                     <i id="themeIcon" class="fa-solid fa-sun text-lg"></i>
@@ -75,7 +75,7 @@
                 <a href="https://github.com/oliver-anh-nguyen" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hidden sm:flex w-10 h-10 rounded-xl dark:bg-slate-900 bg-slate-100 border dark:border-slate-800 border-slate-200 items-center justify-center dark:text-slate-300 text-slate-700 hover:text-brand-500 transition-all">
                     <i class="fa-brands fa-github text-lg"></i>
                 </a>
-                <a href="#contact" class="px-3.5 sm:px-5 py-2.5 rounded-xl bg-brand-500 text-slate-950 font-semibold text-xs sm:text-sm hover:bg-brand-400 transition-all shadow-lg shadow-brand-500/20 whitespace-nowrap">
+                <a href="#contact" class="px-5 py-2.5 rounded-xl bg-brand-500 text-slate-950 font-semibold text-sm hover:bg-brand-400 transition-all shadow-lg shadow-brand-500/20">
                     Get in touch
                 </a>
             </div>
@@ -86,7 +86,7 @@
     <main class="pt-20">
 
         <!-- Hero Section -->
-        <section id="about" class="scroll-mt-20 relative min-h-[92vh] flex items-center justify-center px-6 overflow-hidden py-20">
+        <section id="about" class="relative min-h-[92vh] flex items-center justify-center px-6 overflow-hidden py-20">
             <!-- Background glow gradients -->
             <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-brand-500/10 blur-[150px] rounded-full pointer-events-none"></div>
 
@@ -101,7 +101,7 @@
                 </h1>
 
                 <p class="text-lg sm:text-xl dark:text-slate-400 text-slate-600 max-w-3xl mx-auto mb-10 leading-relaxed">
-                    Senior iOS Engineer with <strong class="dark:text-white text-slate-900 font-semibold">12+ years of experience</strong> building scalable, high-performance mobile applications for <strong class="dark:text-white text-slate-900 font-semibold">10M–100M+ users</strong>. Expert in Swift, SwiftUI, Swift Concurrency, Objective-C, StoreKit, and modern iOS architecture (MVVM, modularization) with a strong track record of delivering growth-driven features, improving app performance, and leading end-to-end development. Proven impact in <strong class="dark:text-white text-slate-900 font-semibold">AI-augmented SDLC (AI SDLC)</strong>, test automation, and cross-functional technical leadership.
+                    Senior iOS Engineer with <strong class="dark:text-white text-slate-900 font-semibold">12+ years of experience</strong> building scalable, high-performance mobile applications for <strong class="dark:text-white text-slate-900 font-semibold">10M–100M+ users</strong>. Expert in Swift, SwiftUI, Swift Concurrency, Objective-C, StoreKit, and modern iOS architecture (MVVM, modularization). Proven impact in <strong class="dark:text-white text-slate-900 font-semibold">AI-augmented SDLC (AI SDLC)</strong>, test automation, and cross-functional technical leadership.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -132,7 +132,7 @@
         </section>
 
         <!-- What I Do & Core Architecture Expertise -->
-        <section id="expertise" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
+        <section id="expertise" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center max-w-xl mx-auto mb-16">
                     <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-3">Core Competencies</h2>
@@ -147,12 +147,12 @@
                         </div>
                         <h3 class="text-xl font-bold dark:text-white text-slate-900 mb-3">Modular &amp; Modern Architecture</h3>
                         <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
-                            Designing scalable applications using Clean Architecture, MVVM, VIPER, and feature modularization. Expert in Swift, SwiftUI, Swift Concurrency, Objective-C, and StoreKit—leading 90% UIKit → SwiftUI migrations with minimal crash rates.
+                            Designing scalable applications using Clean Architecture, MVVM, VIPER, and feature modularization. Spearheaded 90% UIKit → SwiftUI migration while leveraging Swift Concurrency, Objective-C, and StoreKit with a 0.03% crash rate.
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Swift / SwiftUI</span>
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Swift Concurrency</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">UIKit / Obj-C</span>
+                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Objective-C</span>
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">StoreKit</span>
                         </div>
                     </div>
@@ -164,13 +164,12 @@
                         </div>
                         <h3 class="text-xl font-bold dark:text-white text-slate-900 mb-3">High-Scale &amp; Performance</h3>
                         <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
-                            Optimizing load latency, caching, and scalable BFF (Backend-For-Frontend) layers for 10M–100M+ user apps. Proven track record reducing load time by 50% (10s → 5s) and lowering crash rates from 0.5% to 0.03% at scale.
+                            Optimizing memory footprints, payload caching, and BFF (Backend-For-Frontend) layers. Proven track record reducing load time by 50% (10s → 5s), launching ActivityKit Live Activities, and shipping revenue-driving features (GoldPass, CashHub).
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">BFF Layer</span>
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">ActivityKit</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Clean Architecture</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Modularization</span>
+                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">Performance</span>
                         </div>
                     </div>
 
@@ -181,13 +180,12 @@
                         </div>
                         <h3 class="text-xl font-bold dark:text-white text-slate-900 mb-3">Tech Leadership &amp; AI SDLC</h3>
                         <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
-                            Embedding AI-augmented SDLC (AI SDLC) practices—Jira analysis, complexity estimation, architecture, Confluence docs, AI-assisted code reviews, and automated XCTest generation—with human-in-the-loop review guardrails.
+                            Embedding AI-augmented SDLC (AI SDLC) across Jira ticket analysis, complexity estimation, solution architecture, Confluence docs, AI-assisted code reviews, and automated XCTest generation—with human-in-the-loop review guardrails.
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">AI SDLC</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">XCTest / XCUITest</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">CI/CD</span>
-                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">A/B Testing</span>
+                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">XCTest</span>
+                            <span class="px-2.5 py-1 rounded-md dark:bg-slate-800 bg-slate-100 text-xs font-mono dark:text-slate-300 text-slate-700">CI/CD &amp; A/B Testing</span>
                         </div>
                     </div>
                 </div>
@@ -195,7 +193,7 @@
         </section>
 
         <!-- Work Experience Section -->
-        <section id="experience" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
+        <section id="experience" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
             <div class="max-w-4xl mx-auto">
                 <div class="text-center max-w-xl mx-auto mb-16">
                     <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-3">Career History</h2>
@@ -207,14 +205,14 @@
                     <!-- 7-Eleven -->
                     <div class="relative pl-10">
                         <div class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full bg-brand-500 ring-4 dark:ring-slate-950 ring-white"></div>
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-xl shadow-slate-900/5">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-xl shadow-slate-900/5">
                             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                                 <h3 class="text-xl font-bold dark:text-white text-slate-900">Senior iOS Engineer (Tech Lead for iOS)</h3>
-                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-500 text-xs font-semibold w-fit whitespace-nowrap">Jan 2023 — Present</span>
+                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-500 text-xs font-semibold w-fit">Jan 2023 — Present</span>
                             </div>
                             <h4 class="text-brand-500 font-semibold text-sm mb-4">7-Eleven &bull; Dallas, USA</h4>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-6">
-                                Led technical direction for the iOS platform, defining architecture strategy, coding standards, and best practices across multiple features and teams for the <strong class="dark:text-white text-slate-900 font-semibold">7NOW iOS app (10M+ users)</strong>.
+                                Leading technical direction for the iOS platform, defining architecture strategy, coding standards, and best practices across multiple features and teams for the <strong class="dark:text-slate-200 text-slate-900 font-medium">7NOW iOS app (10M+ users)</strong>.
                             </p>
                             <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5 mb-6">
                                 <li>Owned end-to-end system design for the 7NOW iOS app (<strong class="dark:text-white text-slate-900 font-semibold">10M+ users</strong>), aligning technical decisions with product strategy, scalability, and business impact.</li>
@@ -233,69 +231,64 @@
                                 <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Swift &amp; SwiftUI</span>
                                 <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Swift Concurrency</span>
                                 <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">AI SDLC</span>
-                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Live Activities (ActivityKit)</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">ActivityKit</span>
                                 <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Clean Architecture</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">XCTest</span>
                                 <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">CI/CD &amp; A/B Testing</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- VNG Corporation (Consolidated with 3 distinct dated sub-roles) -->
+                    <!-- VNG Corporation (Grouped) -->
                     <div class="relative pl-10">
                         <div class="absolute left-1.5 top-1.5 w-3.5 h-3.5 rounded-full dark:bg-slate-700 bg-slate-400 ring-4 dark:ring-slate-950 ring-white"></div>
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-xl shadow-slate-900/5">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-xl shadow-slate-900/5">
+                            <div class="mb-6">
                                 <h3 class="text-xl font-bold dark:text-white text-slate-900">VNG Corporation</h3>
-                                <span class="text-brand-500 font-semibold text-sm">Vietnam</span>
+                                <h4 class="text-brand-500 font-semibold text-sm mt-1">Vietnam &bull; ZaloPay, Zalo Group &amp; ZingMe</h4>
                             </div>
 
                             <!-- Sub-role 1: ZaloPay -->
                             <div>
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                                    <h4 class="text-base sm:text-lg font-bold dark:text-white text-slate-900">Senior iOS Engineer II — ZaloPay</h4>
-                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit whitespace-nowrap">Oct 2018 — Apr 2022</span>
+                                    <h5 class="text-lg font-bold dark:text-white text-slate-900">Senior iOS Engineer II — ZaloPay</h5>
+                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit">Oct 2018 — Apr 2022</span>
                                 </div>
-                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5 mb-5">
+                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5">
                                     <li>Owned homepage and payment flows for a <strong class="dark:text-white text-slate-900 font-semibold">100M+ user</strong> digital wallet, delivering scalable, high-impact features.</li>
                                     <li>Reduced homepage load time by <strong class="dark:text-white text-slate-900 font-semibold">50% (10s → 5s)</strong> through performance optimization, caching, and debugging.</li>
                                     <li>Applied VIPER architecture + BFF layer, improving scalability, testability, and team productivity.</li>
                                 </ul>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">VIPER Architecture</span>
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">BFF API Layer</span>
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Performance Optimization</span>
-                                </div>
                             </div>
 
                             <!-- Sub-role 2: Zalo Group -->
-                            <div class="pt-6 mt-6 border-t dark:border-slate-800 border-slate-200">
+                            <div class="border-t dark:border-slate-800/80 border-slate-200 pt-6 mt-6">
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                                    <h4 class="text-base sm:text-lg font-bold dark:text-white text-slate-900">Senior iOS Engineer — Zalo Group</h4>
-                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit whitespace-nowrap">Mar 2017 — Mar 2018</span>
+                                    <h5 class="text-lg font-bold dark:text-white text-slate-900">Senior iOS Engineer — Zalo Group</h5>
+                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit">Mar 2017 — Mar 2018</span>
                                 </div>
-                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5 mb-5">
+                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5">
                                     <li>Led development of Bao Moi (<strong class="dark:text-white text-slate-900 font-semibold">10M MAU</strong>), increasing user retention and ad revenue through feature enhancements.</li>
                                 </ul>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Objective-C</span>
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Bao Moi (10M MAU)</span>
-                                </div>
                             </div>
 
                             <!-- Sub-role 3: ZingMe & ZAD -->
-                            <div class="pt-6 mt-6 border-t dark:border-slate-800 border-slate-200">
+                            <div class="border-t dark:border-slate-800/80 border-slate-200 pt-6 mt-6 mb-6">
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                                    <h4 class="text-base sm:text-lg font-bold dark:text-white text-slate-900">iOS Engineer — ZingMe &amp; ZAD (Zalo Group)</h4>
-                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit whitespace-nowrap">Jan 2013 — Jun 2016</span>
+                                    <h5 class="text-lg font-bold dark:text-white text-slate-900">iOS Engineer — ZingMe &amp; ZAD (Zalo Group)</h5>
+                                    <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit">Jan 2013 — Jun 2016</span>
                                 </div>
-                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5 mb-5">
+                                <ul class="space-y-3 dark:text-slate-300 text-slate-700 text-sm list-disc pl-5">
                                     <li>Developed and launched <strong class="dark:text-white text-slate-900 font-semibold">10+ apps</strong> across the ZingMe and Zalo ecosystem; one ranked <strong class="dark:text-white text-slate-900 font-semibold">Top 10 Free Apps</strong> (App Store Vietnam).</li>
                                 </ul>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Objective-C</span>
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">StoreKit</span>
-                                    <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">ZingMe &amp; Zalo Ecosystem</span>
-                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">VIPER Architecture</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">BFF API Layer</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Objective-C</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Performance Optimization</span>
+                                <span class="px-3 py-1 rounded-lg dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-mono">Zalo &amp; ZingMe Ecosystem</span>
                             </div>
                         </div>
                     </div>
@@ -305,7 +298,7 @@
         </section>
 
         <!-- Open Source Projects -->
-        <section id="projects" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
+        <section id="projects" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center max-w-xl mx-auto mb-16">
                     <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-3">Open Source</h2>
@@ -319,7 +312,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-solid fa-lock"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">swift_login_framework</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">swift_login_framework</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 A modular, clean authentication framework written in Swift for rapid enterprise iOS integration.
                             </p>
@@ -335,7 +328,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-solid fa-wave-square"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">swift_vibration_haptic</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">swift_vibration_haptic</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 Lightweight utility package for triggering custom CoreHaptics and tactile device feedback.
                             </p>
@@ -351,7 +344,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-solid fa-network-wired"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">swift_dependency_injection</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">swift_dependency_injection</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 Clean, type-safe dependency injection container tailored for modular Swift applications.
                             </p>
@@ -367,7 +360,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-solid fa-blog"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">swift_nodejs_html_my_posts</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">swift_nodejs_html_my_posts</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 Full-stack integration demo pairing Swift clients with a Node.js backend.
                             </p>
@@ -383,7 +376,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-solid fa-list-check"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">angular_nodejs_mongodb</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">angular_nodejs_mongodb</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 MEAN stack task manager featuring REST endpoints and dynamic client state.
                             </p>
@@ -399,7 +392,7 @@
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 mb-6 text-xl group-hover:scale-110 transition-transform">
                                 <i class="fa-brands fa-android"></i>
                             </div>
-                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono break-all">kotlin_android_programing</h3>
+                            <h3 class="text-lg font-bold dark:text-white text-slate-900 mb-2 font-mono">kotlin_android_programing</h3>
                             <p class="dark:text-slate-400 text-slate-600 text-sm leading-relaxed mb-4">
                                 Android programming labs and architectural samples built with Kotlin.
                             </p>
@@ -413,7 +406,7 @@
         </section>
 
         <!-- Education & Credentials -->
-        <section id="credentials" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
+        <section id="credentials" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
             <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
                 <!-- Education -->
                 <div>
@@ -423,19 +416,19 @@
                     </div>
 
                     <div class="space-y-6">
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-lg shadow-slate-900/5">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-lg shadow-slate-900/5">
+                            <div class="flex items-center justify-between gap-2 mb-2">
                                 <h3 class="text-lg font-bold dark:text-white text-slate-900">Master of Science in Computer Science</h3>
-                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-500 text-xs font-semibold w-fit whitespace-nowrap">2022 — 2024</span>
+                                <span class="px-3 py-1 rounded-full bg-brand-500/10 text-brand-500 text-xs font-semibold">2022 — 2024</span>
                             </div>
                             <h4 class="text-brand-500 font-medium text-sm mb-2">Maharishi International University &bull; USA</h4>
                             <p class="dark:text-slate-400 text-slate-600 text-sm">GPA: 3.93 / 4.0. Advanced computer science coursework, distributed systems, and software engineering methodologies.</p>
                         </div>
 
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-lg shadow-slate-900/5">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 shadow-lg shadow-slate-900/5">
+                            <div class="flex items-center justify-between gap-2 mb-2">
                                 <h3 class="text-lg font-bold dark:text-white text-slate-900">Bachelor of Science in Computer Science</h3>
-                                <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold w-fit whitespace-nowrap">2008 — 2012</span>
+                                <span class="px-3 py-1 rounded-full dark:bg-slate-800 bg-slate-100 dark:text-slate-300 text-slate-700 text-xs font-semibold">2008 — 2012</span>
                             </div>
                             <h4 class="text-brand-500 font-medium text-sm mb-2">HCM Education University &bull; Vietnam</h4>
                             <p class="dark:text-slate-400 text-slate-600 text-sm">Foundational computer science, algorithms, data structures, and core software design principles.</p>
@@ -451,7 +444,7 @@
                     </div>
 
                     <div class="space-y-6">
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 shrink-0 text-xl">
                                 <i class="fa-solid fa-certificate"></i>
                             </div>
@@ -462,7 +455,7 @@
                             </div>
                         </div>
 
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 shrink-0 text-xl">
                                 <i class="fa-solid fa-award"></i>
                             </div>
@@ -473,7 +466,7 @@
                             </div>
                         </div>
 
-                        <div class="p-6 sm:p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
+                        <div class="p-8 rounded-2xl dark:bg-slate-900/60 bg-white border dark:border-slate-800 border-slate-200 flex items-start gap-4 shadow-lg shadow-slate-900/5">
                             <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center text-brand-500 shrink-0 text-xl">
                                 <i class="fa-solid fa-language"></i>
                             </div>
@@ -489,7 +482,7 @@
         </section>
 
         <!-- Blogs & Articles Preview -->
-        <section id="blogs" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
+        <section id="blogs" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200 dark:bg-slate-900/30 bg-slate-50/50">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center max-w-xl mx-auto mb-16">
                     <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-3">Knowledge Sharing</h2>
@@ -537,7 +530,7 @@
         </section>
 
         <!-- Contact Section -->
-        <section id="contact" class="scroll-mt-20 py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
+        <section id="contact" class="py-24 px-6 dark:border-t dark:border-slate-900 border-t border-slate-200">
             <div class="max-w-3xl mx-auto text-center">
                 <h2 class="text-xs font-bold tracking-widest text-brand-500 uppercase mb-3">Get In Touch</h2>
                 <p class="text-3xl sm:text-4xl font-bold tracking-tight dark:text-white text-slate-900 mb-6">Let's build exceptional mobile platforms together.</p>
@@ -564,7 +557,7 @@
                 <span class="w-6 h-6 rounded bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-500 text-xs font-mono">ON</span>
                 Tuan Anh Nguyen (Oliver)
             </div>
-            <p>© 2027 - Oliver Nguyen Portfolio, Coppell TX.</p>
+            <p>&copy; 2027 - Oliver Nguyen Portfolio, Coppell TX.</p>
             <div class="flex items-center gap-4 dark:text-slate-400 text-slate-700">
                 <a href="https://github.com/oliver-anh-nguyen" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-brand-500 transition-colors">
                     <i class="fa-brands fa-github text-lg"></i>
@@ -576,42 +569,97 @@
         </div>
     </footer>
 
+    <!-- Floating Scroll-to-Top Button with Circular Progress Ring -->
+    <button
+        id="scrollToTop"
+        type="button"
+        aria-label="Scroll to top"
+        title="Back to top"
+        class="group fixed right-5 bottom-5 sm:right-6 sm:bottom-6 z-40 w-12 h-12 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border border-slate-200 dark:border-slate-700/80 shadow-lg shadow-slate-900/15 dark:shadow-slate-950/50 flex items-center justify-center opacity-0 translate-y-4 pointer-events-none transition-all duration-300 hover:border-brand-500 dark:hover:border-brand-500 hover:bg-brand-500/10 dark:hover:bg-brand-500/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+    >
+        <svg class="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 48 48" aria-hidden="true">
+            <circle
+                cx="24"
+                cy="24"
+                r="21"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                class="text-slate-200/70 dark:text-slate-800/80"
+            />
+            <circle
+                id="scrollToTopRing"
+                cx="24"
+                cy="24"
+                r="21"
+                fill="none"
+                stroke="#22c55e"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-dasharray="131.95"
+                stroke-dashoffset="131.95"
+                class="transition-[stroke-dashoffset] duration-75 ease-out"
+            />
+        </svg>
+        <i class="fa-solid fa-arrow-up text-sm text-brand-500 relative z-10 transition-transform duration-200 group-hover:-translate-y-0.5"></i>
+    </button>
+
     <!-- Theme Toggle & Scroll Progress Script -->
     <script>
-        // Theme switching (persisted in localStorage, defaults to dark)
-        const htmlEl = document.documentElement;
+        // Dark/Light Theme Toggle (toggles `dark` class on <html> for Tailwind darkMode: 'class')
+        const htmlTag = document.documentElement;
         const themeToggle = document.getElementById('themeToggle');
         const themeIcon = document.getElementById('themeIcon');
 
-        function applyTheme(mode) {
-            const isDark = mode === 'dark';
-            htmlEl.classList.toggle('dark', isDark);
+        themeToggle.addEventListener('click', () => {
+            const isDark = htmlTag.classList.toggle('dark');
             themeIcon.classList.toggle('fa-sun', isDark);
             themeIcon.classList.toggle('fa-moon', !isDark);
-            try { localStorage.setItem('oliver-portfolio-theme', mode); } catch (e) {}
-        }
-
-        let savedTheme = 'dark';
-        try {
-            const stored = localStorage.getItem('oliver-portfolio-theme');
-            if (stored === 'light' || stored === 'dark') savedTheme = stored;
-        } catch (e) {}
-        applyTheme(savedTheme);
-
-        themeToggle.addEventListener('click', () => {
-            applyTheme(htmlEl.classList.contains('dark') ? 'light' : 'dark');
         });
 
-        // Smooth top scroll progress bar
+        // Smooth Top Scroll Progress Bar & Floating Scroll-to-Top Button
         const scrollProgress = document.getElementById('scrollProgress');
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        const scrollToTopRing = document.getElementById('scrollToTopRing');
+        const RING_CIRCUMFERENCE = 2 * Math.PI * 21; // matches r="21" (~131.95)
         let ticking = false;
 
         function updateScrollProgress() {
-            const scrollTop = window.scrollY || document.documentElement.scrollTop;
-            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const progress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-            scrollProgress.style.width = `${progress}%`;
+            const scrollTop = window.scrollY;
+            const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+            const ratio = scrollable > 0 ? Math.min(1, Math.max(0, scrollTop / scrollable)) : 0;
+            const percent = ratio * 100;
+
+            // Update top header bar
+            scrollProgress.style.width = `${percent}%`;
+
+            // Update circular ring progress
+            if (scrollToTopRing) {
+                scrollToTopRing.style.strokeDashoffset = `${RING_CIRCUMFERENCE * (1 - ratio)}`;
+            }
+
+            // Toggle Scroll-to-Top button visibility after 360px
+            if (scrollToTopBtn) {
+                const show = scrollTop > 360;
+                scrollToTopBtn.classList.toggle('opacity-100', show);
+                scrollToTopBtn.classList.toggle('translate-y-0', show);
+                scrollToTopBtn.classList.toggle('pointer-events-auto', show);
+                scrollToTopBtn.classList.toggle('opacity-0', !show);
+                scrollToTopBtn.classList.toggle('translate-y-4', !show);
+                scrollToTopBtn.classList.toggle('pointer-events-none', !show);
+            }
+
             ticking = false;
+        }
+
+        if (scrollToTopBtn) {
+            scrollToTopBtn.addEventListener('click', () => {
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                window.scrollTo({
+                    top: 0,
+                    behavior: prefersReducedMotion ? 'auto' : 'smooth'
+                });
+            });
         }
 
         window.addEventListener('scroll', () => {
@@ -620,6 +668,7 @@
                 ticking = true;
             }
         }, { passive: true });
+
         updateScrollProgress();
     </script>
 
